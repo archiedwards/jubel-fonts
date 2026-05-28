@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'ABCProphet';
+  src: url('https://jubelbeer.com/cdn/shop/t/41/assets/ABCProphet-Bold.woff?v=14882674237772650681749139970') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ABCProphet';
+  src: url('https://jubelbeer.com/cdn/shop/t/41/assets/ABCProphet-ExtraBold.woff?v=144768846592733093241749139971') format('woff');
+  font-weight: 800;
+  font-style: normal;
+}
